@@ -1,0 +1,50 @@
+[
+  {
+    "name": "Homepage",
+    "url": "/"
+  },
+  {
+    "name": "News and Stories",
+    "url": "/news-stories"
+  },
+  {
+    "name": "The 2030 Agenda for Sustainable Development",
+    "url": "/how-we-work/2030-agenda-for-sustainable-development"
+  },
+  {
+    "name": "Articles",
+    "url": "/articles"
+  },
+  {
+    "name": "Publications",
+    "url": "/publications"
+  },
+  {
+    "name": "Progress of the World's Women",
+    "url": "/digital-library/progress-of-the-worlds-women"
+  },
+  {
+    "name": "World Survey on the Role of Women in Development",
+    "url": "/digital-library/world-survey-on-the-role-of-women-in-development"
+  },
+  {
+    "name": "Gender Snapshot",
+    "url": "/resources/gender-snapshot"
+  },
+  {
+    "name": "Get Involved all woemn and girls",
+    "url": "/get-involved/for-all-women-and-girls"
+  },
+  {
+    "name": "Annual Report 2025",
+    "url": "/annual-report/2025"
+  },
+  {
+    "name": "International Women's Day",
+    "url": "/get-involved/international-womens-day"
+  },
+  {
+    "name": "Commission on the Status of Women",
+    "url": "/how-we-work/commission-on-the-status-of-women"
+  }
+]

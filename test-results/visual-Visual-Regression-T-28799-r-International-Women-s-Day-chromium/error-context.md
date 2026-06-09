@@ -1,0 +1,540 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - link "Skip to main content" [ref=e2] [cursor=pointer]:
+    - /url: "#main-content"
+  - generic [ref=e3]:
+    - banner [ref=e4]:
+      - generic [ref=e10]:
+        - navigation "Universal menu" [ref=e11]:
+          - heading "Universal menu" [level=2] [ref=e12]
+          - list [ref=e13]:
+            - listitem [ref=e14]:
+              - link "Global" [ref=e15] [cursor=pointer]:
+                - /url: https://www.unwomen.org/en
+            - listitem [ref=e16]:
+              - button "Regions" [ref=e17] [cursor=pointer]
+            - listitem [ref=e18]:
+              - link "Data" [ref=e19] [cursor=pointer]:
+                - /url: https://data.unwomen.org/
+            - listitem [ref=e20]:
+              - link "Training" [ref=e21] [cursor=pointer]:
+                - /url: https://portal.trainingcentre.unwomen.org/?lang=en
+            - listitem [ref=e22]:
+              - link "Transparency" [ref=e23] [cursor=pointer]:
+                - /url: https://open.unwomen.org/en
+        - generic [ref=e26]:
+          - generic [ref=e27]: Select your language
+          - combobox [ref=e28]
+          - combobox "×English" [ref=e31] [cursor=pointer]:
+            - textbox "English" [ref=e32]
+      - generic [ref=e33]:
+        - link "UN Women - For all women and girls" [ref=e36] [cursor=pointer]:
+          - /url: https://www.unwomen.org/en
+          - img "UN Women - For all women and girls" [ref=e39]
+        - generic [ref=e40]:
+          - navigation "Main Navigation-HQ" [ref=e41]:
+            - heading "Main Navigation-HQ" [level=2] [ref=e42]
+            - list [ref=e43]:
+              - listitem [ref=e44]:
+                - link "Who we are" [ref=e45] [cursor=pointer]:
+                  - /url: /en/about-us
+                  - generic [ref=e46]: Who we are
+              - listitem [ref=e47]:
+                - link "What we do" [ref=e48] [cursor=pointer]:
+                  - /url: /en/what-we-do
+                  - generic [ref=e49]: What we do
+              - listitem [ref=e50]:
+                - link "News and stories" [ref=e51] [cursor=pointer]:
+                  - /url: /en/news-stories
+                  - generic [ref=e52]: News and stories
+              - listitem [ref=e53]:
+                - link "Digital library" [ref=e54] [cursor=pointer]:
+                  - /url: /en/resources
+                  - generic [ref=e55]: Digital library
+              - listitem [ref=e56]:
+                - link "Get involved" [ref=e57] [cursor=pointer]:
+                  - /url: /en/get-involved
+                  - generic [ref=e58]: Get involved
+          - generic [ref=e59]:
+            - text: 
+            - button "open search input" [ref=e60] [cursor=pointer]:
+              - img [ref=e62]
+              - generic [ref=e65]: Open Search
+            - text: 
+          - generic: 
+          - navigation "Donate button menu" [ref=e66]:
+            - heading "Donate button menu" [level=2] [ref=e67]
+            - link "Donate" [ref=e68] [cursor=pointer]:
+              - /url: https://donate.unwomen.org/en/donate-to-international-womens-day?utm_source=unwomen.org&utm_medium=cta-header&utm_campaign=IWD-2026&utm_content=donate-button&utm_term=fix-header
+        - text: 
+    - main [ref=e69]:
+      - generic [ref=e71]:
+        - text: /
+        - article [ref=e73]:
+          - navigation "Breadcrumb" [ref=e76]:
+            - heading "Breadcrumb" [level=2] [ref=e77]
+            - list [ref=e78]:
+              - listitem [ref=e79]:
+                - 'link "Breadcrumbs: Home page" [ref=e80] [cursor=pointer]':
+                  - /url: /en
+                  - text: Home
+              - listitem [ref=e81]:
+                - 'link "Breadcrumbs: Get Involved page" [ref=e82] [cursor=pointer]':
+                  - /url: /en/get-involved
+                  - text: Get Involved
+          - generic [ref=e86]:
+            - heading "International Women’s Day 2026" [level=1] [ref=e87]
+            - heading "Rights. Justice. Action." [level=2] [ref=e88]:
+              - generic [ref=e89]: Rights. Justice. Action.
+            - list [ref=e90]:
+              - listitem [ref=e91]:
+                - link "Share to Facebook" [ref=e92] [cursor=pointer]:
+                  - /url: https://www.facebook.com/sharer/sharer.php?u=https://www.unwomen.org/en/get-involved/international-womens-day&title=International%20Women%E2%80%99s%20Day%202026
+                  - generic [ref=e93]: 
+              - listitem [ref=e94]:
+                - link "Share to Twitter" [ref=e95] [cursor=pointer]:
+                  - /url: https://twitter.com/intent/tweet?text=International%20Women%E2%80%99s%20Day%202026+https://www.unwomen.org/en/get-involved/international-womens-day
+              - listitem [ref=e97]:
+                - link "Share to Linkedin" [ref=e98] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/shareArticle?mini=true&url=https://www.unwomen.org/en/get-involved/international-womens-day&title=International%20Women%E2%80%99s%20Day%202026&source=https://www.unwomen.org
+                  - generic [ref=e99]: 
+              - listitem [ref=e100]:
+                - link "Share to E-mail" [ref=e101] [cursor=pointer]:
+                  - /url: mailto:?subject=International%20Women%E2%80%99s%20Day%202026&body=https://www.unwomen.org/en/get-involved/international-womens-day
+                  - generic [ref=e102]: 
+          - generic [ref=e119]:
+            - generic [ref=e124]:
+              - heading "Women’s rights mean nothing if we cannot defend them." [level=2] [ref=e125]
+              - generic [ref=e126]:
+                - paragraph [ref=e127]: International Women’s Day 2026 comes at a time when justice systems are under strain. Conflict, repression, and political tensions are weakening the rule of law.
+                - paragraph [ref=e128]:
+                  - text: The result – women and girls have just
+                  - link "64 per cent of the legal rights of men" [ref=e129] [cursor=pointer]:
+                    - /url: https://wbl.worldbank.org/en/wbl
+                  - text: .
+                - paragraph [ref=e130]: Women are turned away, not believed, revictimized, or priced out of legal support. Equality never arrives.
+            - paragraph [ref=e137]:
+              - iframe [ref=e138]:
+                - generic [ref=f1e3]:
+                  - region [ref=f1e4]
+                  - generic:
+                    - generic:
+                      - generic:
+                        - 'button "Play, title: International Women''s Day 2026" [ref=f1e9] [cursor=pointer]'
+                        - link "Watermark" [ref=f1e13] [cursor=pointer]:
+                          - /url: https://webtv.un.org
+                          - img "Watermark" [ref=f1e14]
+            - generic [ref=e143]:
+              - heading "Women and girls are living without full legal protection" [level=2] [ref=e144]
+              - iframe [ref=e146]:
+                - generic [ref=f2e5]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - region "Content":
+                          - generic: You have entered page 1
+                          - generic [ref=f2e6]:
+                            - img [ref=f2e10]
+                            - img [ref=f2e15]
+                            - img [ref=f2e20]
+                            - generic [ref=f2e22]:
+                              - generic [ref=f2e23]: 54, Number Counter
+                              - generic [ref=f2e24]: "53"
+                            - generic [ref=f2e27]:
+                              - generic [ref=f2e28]: 44, Number Counter
+                              - generic [ref=f2e29]: "43"
+                            - heading "3 in 4" [level=2] [ref=f2e44]:
+                              - generic [ref=f2e46]: 3 in 4
+                            - img [ref=f2e60]
+            - generic [ref=e151]:
+              - heading "When justice fails, women pay the price" [level=2] [ref=e152]
+              - generic [ref=e153]:
+                - paragraph [ref=e154]:
+                  - strong [ref=e155]: Justice is not blind. It protects power and continues to rule against women and girls.
+                - paragraph [ref=e156]:
+                  - text: In nearly 70 per cent of surveyed countries,
+                  - link "women face more barriers accessing justice than men" [ref=e157] [cursor=pointer]:
+                    - /url: https://docs.un.org/E/CN.6/2026/3
+                  - text: .
+                - paragraph [ref=e158]: Can't afford a lawyer? Justice denied. Legal fees, transportation, childcare, lost wages keep millions of women locked out of justice systems.
+                - paragraph [ref=e159]: Want to report an injustice? Be prepared to be ignored, disbelieved, or – worse – blamed and silenced.
+                - paragraph [ref=e160]:
+                  - text: For the
+                  - link "676 million women and girls living within 50 km of active conflict zones" [ref=e161] [cursor=pointer]:
+                    - /url: https://www.unwomen.org/en/articles/facts-and-figures/facts-and-figures-women-peace-and-security
+                  - text: ", justice systems are largely absent and perpetrators act with impunity."
+            - generic [ref=e166]:
+              - heading "What justice actually means for women and girls" [level=2] [ref=e167]
+              - generic [ref=e168]:
+                - paragraph [ref=e169]:
+                  - strong [ref=e170]: Without justice, rights are just words. With justice, rights become power.
+                - list [ref=e171]:
+                  - listitem [ref=e172]: Laws that protect women and girls from violence, discrimination, and exploitation.
+                  - listitem [ref=e173]: Courts that believe ALL women and girls and end impunity.
+                  - listitem [ref=e174]: Legal aid that women and girls can access and afford.
+                  - listitem [ref=e175]: Support to recover when rights are violated.
+            - iframe [ref=e184]:
+              - generic [active] [ref=f3e1]:
+                - generic "YouTube Video Player" [ref=f3e3]
+                - generic [ref=f3e5]:
+                  - generic:
+                    - generic:
+                      - button "Play video" [ref=f3e10] [cursor=pointer]:
+                        - generic [ref=f3e13]:
+                          - img
+                      - button "Hide player controls" [ref=f3e14] [cursor=pointer]
+                      - generic [ref=f3e16]:
+                        - generic [ref=f3e21]:
+                          - generic [ref=f3e22]:
+                            - link "RIGHTS. JUSTICE. ACTION. | International Women's Day 2026" [ref=f3e23] [cursor=pointer]:
+                              - /url: https://www.youtube.com/watch?v=AOsAhNvt0Gs
+                            - link "UN Women" [ref=f3e24] [cursor=pointer]:
+                              - /url: /channel/UCXDenzwzeXM1TNtTuWj8C4A
+                              - generic [ref=f3e25]: UN Women
+                          - generic [ref=f3e26]:
+                            - button "thumbnail-image" [ref=f3e27] [cursor=pointer]:
+                              - img "thumbnail-image" [ref=f3e28]
+                            - generic [ref=f3e30]:
+                              - generic: UN Women
+                              - generic: 76.6K subscribers
+                        - generic [ref=f3e31]:
+                          - button "Share" [ref=f3e34] [cursor=pointer]:
+                            - generic [ref=f3e38]:
+                              - img
+                          - link "Watch on YouTube" [ref=f3e45] [cursor=pointer]:
+                            - /url: https://www.youtube.com/watch?v=AOsAhNvt0Gs
+                            - generic [ref=f3e48]:
+                              - text: Watch on
+                              - img [ref=f3e50]:
+                                - generic [ref=f3e52]:
+                                  - img
+            - generic [ref=e189]:
+              - heading "What you can do for Rights. Justice. Action." [level=2] [ref=e190]
+              - paragraph [ref=e192]: Justice doesn’t just happen. It is built and must be funded. Join and support UN Women as we continue to stand with women’s movements worldwide and work with governments that choose equality.
+            - generic [ref=e197]:
+              - generic [ref=e199]:
+                - link "/en/articles/explainer/what-justice-means-to-women-and-how-to-deliver-it" [ref=e200] [cursor=pointer]:
+                  - /url: /en/articles/explainer/what-justice-means-to-women-and-how-to-deliver-it
+                - img "GIF of a rotating icon depicting justice" [ref=e203]
+                - generic [ref=e204]:
+                  - heading "Learn" [level=2] [ref=e205]
+                  - heading "Know your rights and why justice matters" [level=5] [ref=e206]
+              - generic [ref=e208]:
+                - link "https://www.instagram.com/unwomen" [ref=e209] [cursor=pointer]:
+                  - /url: https://www.instagram.com/unwomen
+                - img "GIF of a rotating icon depicting female symbol" [ref=e212]
+                - generic [ref=e213]:
+                  - heading "Speak out" [level=2] [ref=e214]
+                  - heading "Share the stories, speak out, engage on social media" [level=5] [ref=e215]
+              - generic [ref=e217]:
+                - link "https://donate.unwomen.org/en/donate-to-international-womens-day?utm_source=unw…" [ref=e218] [cursor=pointer]:
+                  - /url: https://donate.unwomen.org/en/donate-to-international-womens-day?utm_source=unwomen.org&utm_medium=cta-body&utm_campaign=IWD-2026&utm_content=donate-button&utm_term=get-involved
+                - img "GIF of a rotating icon depicting a handshake forming a heart" [ref=e221]
+                - generic [ref=e222]:
+                  - heading "Donate" [level=2] [ref=e223]
+                  - heading "Join us in supporting women worldwide as they fight for rights, justice, and equality" [level=5] [ref=e224]
+            - article [ref=e226]:
+              - generic [ref=e228]:
+                - generic [ref=e229]:
+                  - 'heading "Case open: Justice for all women and girls" [level=2] [ref=e230]'
+                  - generic [ref=e231]:
+                    - generic [ref=e232]:
+                      - paragraph [ref=e233]: Around the world, millions of women and girls face violence, discrimination, and abuse.
+                      - paragraph [ref=e234]: "Too often, the message they receive is the same: Justice and help is not on the cards for them. Laws exist, but they do not deliver justice or protection on their own. This explainer puts that failure on trial."
+                    - link "Go to Read more" [ref=e235] [cursor=pointer]:
+                      - /url: /en/articles/explainer/case-open-justice-for-all-women-and-girls
+                      - text: Read more
+                - figure [ref=e237]:
+                  - 'link "Go toCase open: Justice for all women and girlspage" [ref=e238] [cursor=pointer]':
+                    - /url: /en/articles/explainer/case-open-justice-for-all-women-and-girls
+                    - img "Portrait of a woman standing against a blue-to-purple gradient background with a faint image of a classical courthouse-style building with columns behind her. A large silver balance scale appears above and behind her head, with one side tilted lower than the other. She is wearing a black top and layered beaded necklaces in bright orange, yellow and red. She faces the camera with a serious expression." [ref=e242]
+            - complementary [ref=e247]
+            - article [ref=e249]:
+              - generic [ref=e251]:
+                - generic [ref=e252]:
+                  - heading "What is feminism?" [level=2] [ref=e253]
+                  - generic [ref=e254]:
+                    - paragraph [ref=e256]: "A simple guide to an often-misunderstood topic: Learn about women’s fight for equality and what it means for feminist movements today."
+                    - link "Go to Read more" [ref=e257] [cursor=pointer]:
+                      - /url: /en/articles/explainer/what-is-feminism
+                      - text: Read more
+                - figure [ref=e259]:
+                  - link "Go toWhat is feminism?page" [ref=e260] [cursor=pointer]:
+                    - /url: /en/articles/explainer/what-is-feminism
+                    - img "Three young, diverse women standing close together with their arms around each other against a blue background with a pink gradient at the bottom. They are facing the camera with relaxed expressions and are wearing light-coloured tops layered with patterned sweater vests." [ref=e264]
+            - complementary [ref=e269]
+            - article [ref=e271]:
+              - generic [ref=e273]:
+                - generic [ref=e274]:
+                  - heading "Why women can't get protection from AI deepfake abuse" [level=2] [ref=e275]
+                  - generic [ref=e276]:
+                    - generic [ref=e277]:
+                      - paragraph [ref=e278]: What is deepfake abuse?
+                      - paragraph [ref=e279]: And why are laws, platforms, and justice systems failing women?
+                      - paragraph [ref=e280]: Find out in this explainer.
+                    - link "Go to Read more" [ref=e281] [cursor=pointer]:
+                      - /url: /en/articles/explainer/when-justice-fails-why-women-cant-get-protection-from-ai-deepfake-abuse
+                      - text: Read more
+                - figure [ref=e283]:
+                  - link "Go toWhy women can't get protection from AI deepfake abusepage" [ref=e284] [cursor=pointer]:
+                    - /url: /en/articles/explainer/when-justice-fails-why-women-cant-get-protection-from-ai-deepfake-abuse
+                    - img "Portrait d'une personne regardant directement l'appareil photo sur un fond bleu et violet. Des barres graphiques horizontales masquent et déforment partiellement la moitié inférieure de son visage et de son corps. Un motif en forme d'onde sonore apparaît derrière sa tête, et des symboles numériques tels que des croix, des points d'interrogation et un emoji en colère s'affichent autour d'elle. La personne tient un téléphone portable." [ref=e288]
+            - generic [ref=e293]:
+              - generic [ref=e294]:
+                - heading "Media centre" [level=2] [ref=e295]
+                - navigation [ref=e296]:
+                  - button "Previous slide" [disabled]:
+                    - text: 
+                    - generic: swipe left
+                  - button "Next slide" [ref=e297] [cursor=pointer]:
+                    - text: 
+                    - generic [ref=e298]: swipe right
+              - generic [ref=e300]:
+                - 'link "UN Under-Secretary-General and UN Women Executive Director Sima Bahous delivers remarks at the 2026 commemoration of International Women’s Day, 9 March 2026, UN headquarters. Photo: UN Women/Ryan Brown. Speech In the face of pushback against gender equality, we do not back down, we rise higher 9 March 2026" [ref=e303] [cursor=pointer]':
+                  - /url: https://www.unwomen.org/en/news-stories/speech/2026/03/speech-in-the-face-of-pushback-against-gender-equality-we-do-not-back-down-we-rise-higher
+                  - generic [ref=e304]:
+                    - 'img "UN Under-Secretary-General and UN Women Executive Director Sima Bahous delivers remarks at the 2026 commemoration of International Women’s Day, 9 March 2026, UN headquarters. Photo: UN Women/Ryan Brown." [ref=e309]'
+                    - generic [ref=e311]: Speech
+                    - heading "In the face of pushback against gender equality, we do not back down, we rise higher" [level=3] [ref=e312]
+                    - time [ref=e313]: 9 March 2026
+                - link "Anne Hathaway at UN Women's International Women's Day observance Speech UN Women Goodwill Ambassador Anne Hathaway on International Women’s Day 9 March 2026" [ref=e316] [cursor=pointer]:
+                  - /url: https://www.unwomen.org/en/news-stories/speech/2026/03/speech-un-women-goodwill-ambassador-anne-hathaway-on-international-womens-day
+                  - generic [ref=e317]:
+                    - img "Anne Hathaway at UN Women's International Women's Day observance" [ref=e322]
+                    - generic [ref=e324]: Speech
+                    - heading "UN Women Goodwill Ambassador Anne Hathaway on International Women’s Day" [level=3] [ref=e325]
+                    - time [ref=e326]: 9 March 2026
+                - article [ref=e330]:
+                  - link "Press release No country in the world has reached full legal equality for women and girls 4 March 2026" [ref=e331] [cursor=pointer]:
+                    - /url: /en/news-stories/press-release/2026/03/no-country-in-the-world-has-reached-full-legal-equality-for-women-and-girls
+                    - generic [ref=e332]:
+                      - article [ref=e335]:
+                        - img "Six women standing closely together against a blue-to-purple gradient background, facing the camera with serious expressions. They are positioned in two rows, with a metallic UN Women logo displayed behind them. The women have diverse appearances and wear dark and neutral-toned clothing, creating a strong, unified group portrait." [ref=e338]
+                      - generic [ref=e340]: Press release
+                      - heading "No country in the world has reached full legal equality for women and girls" [level=3] [ref=e341]
+                      - time [ref=e342]: 4 March 2026
+                - link "UNWomen_Placeholder Media advisory Anne Hathaway to headline UN Women’s International Women’s Day Event at the United Nations 6 March 2026" [ref=e345] [cursor=pointer]:
+                  - /url: https://www.unwomen.org/en/news-stories/media-advisory/2026/03/anne-hathaway-to-headline-un-womens-international-womens-day-event-at-the-united-nations
+                  - generic [ref=e346]:
+                    - img "UNWomen_Placeholder" [ref=e351]
+                    - generic [ref=e353]: Media advisory
+                    - heading "Anne Hathaway to headline UN Women’s International Women’s Day Event at the United Nations" [level=3] [ref=e354]
+                    - time [ref=e355]: 6 March 2026
+                - 'link "UN Women Executive Director Sima Bahous. Photo: UN Photo/Evan Schneider. Statement UN Women Executive Director’s statement for International Women’s Day 6 March 2026" [ref=e358] [cursor=pointer]':
+                  - /url: https://www.unwomen.org/en/news-stories/statement/2026/03/un-women-executive-directors-statement-for-international-womens-day
+                  - generic [ref=e359]:
+                    - 'img "UN Women Executive Director Sima Bahous. Photo: UN Photo/Evan Schneider." [ref=e364]'
+                    - generic [ref=e366]: Statement
+                    - heading "UN Women Executive Director’s statement for International Women’s Day" [level=3] [ref=e367]
+                    - time [ref=e368]: 6 March 2026
+                - 'link "UNWomen_Placeholder Video Video: UN Women’s message on IWD 2026 6 March 2026" [ref=e371] [cursor=pointer]':
+                  - /url: https://youtu.be/Npl_aCPTolA?si=8SmzctEoPuKL0cZr
+                  - generic [ref=e372]:
+                    - img "UNWomen_Placeholder" [ref=e377]
+                    - generic [ref=e379]: Video
+                    - 'heading "Video: UN Women’s message on IWD 2026" [level=3] [ref=e380]'
+                    - time [ref=e381]: 6 March 2026
+                - link "UNWomen_Placeholder Statement UN Secretary-General’s message on International Women’s Day 8 March 2026" [ref=e384] [cursor=pointer]:
+                  - /url: https://www.unwomen.org/en/news-stories/statement/2026/03/un-secretary-generals-message-on-international-womens-day
+                  - generic [ref=e385]:
+                    - img "UNWomen_Placeholder" [ref=e390]
+                    - generic [ref=e392]: Statement
+                    - heading "UN Secretary-General’s message on International Women’s Day" [level=3] [ref=e393]
+                    - time [ref=e394]: 8 March 2026
+                - link "UNWomen_Placeholder Media advisory International Women’s Day 2026 & the 70th Session of the UN Commission on the Status of Women 25 February 2026" [ref=e397] [cursor=pointer]:
+                  - /url: https://www.unwomen.org/en/news-stories/media-advisory/2026/02/iwd2026-and-csw70
+                  - generic [ref=e398]:
+                    - img "UNWomen_Placeholder" [ref=e403]
+                    - generic [ref=e405]: Media advisory
+                    - heading "International Women’s Day 2026 & the 70th Session of the UN Commission on the Status of Women" [level=3] [ref=e406]
+                    - time [ref=e407]: 25 February 2026
+            - generic [ref=e412]:
+              - generic [ref=e413]:
+                - heading "Justice in action" [level=2] [ref=e414]
+                - navigation [ref=e415]:
+                  - button "Previous slide" [disabled]:
+                    - text: 
+                    - generic: swipe left
+                  - button "Next slide" [ref=e416] [cursor=pointer]:
+                    - text: 
+                    - generic [ref=e417]: swipe right
+              - generic [ref=e419]:
+                - article [ref=e423]:
+                  - link "Explainer What justice means to women – and how to deliver it 4 March 2026" [ref=e424] [cursor=pointer]:
+                    - /url: /en/articles/explainer/what-justice-means-to-women-and-how-to-deliver-it
+                    - generic [ref=e425]:
+                      - article [ref=e428]:
+                        - generic [ref=e429]:
+                          - generic [ref=e430]: Image
+                          - img "Portrait of a woman seated in a wheelchair against a blue-to-purple gradient background. She is wearing a red long-sleeve top under a plaid sleeveless dress. One hand rests on the arm of the wheelchair. Behind her is a large silver graphic of an institutional-style building with columns and a triangular roof. She is looking toward the camera with a neutral expression." [ref=e433]
+                      - generic [ref=e435]: Explainer
+                      - heading "What justice means to women – and how to deliver it" [level=3] [ref=e436]
+                      - time [ref=e437]: 4 March 2026
+                - 'link "Photo: UN Women/Ploy Phutpheng Feature When laws change, lives change: What justice looks like on the ground for women 5 March 2026" [ref=e440] [cursor=pointer]':
+                  - /url: https://www.unwomen.org/en/news-stories/feature-story/2026/03/when-laws-change-lives-change-what-justice-looks-like-on-the-ground-for-women
+                  - generic [ref=e441]:
+                    - 'img "Photo: UN Women/Ploy Phutpheng" [ref=e446]'
+                    - generic [ref=e448]: Feature
+                    - 'heading "When laws change, lives change: What justice looks like on the ground for women" [level=3] [ref=e449]'
+                    - time [ref=e450]: 5 March 2026
+                - article [ref=e454]:
+                  - 'link "Timeline Never backing down: Women march forward for equal rights 25 February 2026" [ref=e455] [cursor=pointer]':
+                    - /url: /en/articles/timeline/never-backing-down-women-march-forward-for-equal-rights
+                    - generic [ref=e456]:
+                      - article [ref=e459]:
+                        - generic [ref=e460]:
+                          - generic [ref=e461]: Image
+                          - img "collage of female activists" [ref=e464]
+                      - generic [ref=e466]: Timeline
+                      - 'heading "Never backing down: Women march forward for equal rights" [level=3] [ref=e467]'
+                      - time [ref=e468]: 25 February 2026
+                - article [ref=e472]:
+                  - link "Feature story What it is like to survive female genital mutilation (FGM) 26 January 2026" [ref=e473] [cursor=pointer]:
+                    - /url: /en/news-stories/feature-story/2026/01/what-it-is-like-to-survive-female-genital-mutilation-fgm
+                    - generic [ref=e474]:
+                      - article [ref=e477]:
+                        - img "Men hold anti FGM signs at awareness training sessions" [ref=e480]
+                      - generic [ref=e482]: Feature story
+                      - heading "What it is like to survive female genital mutilation (FGM)" [level=3] [ref=e483]
+                      - time [ref=e484]: 26 January 2026
+                - link "dscn3492.jpg.jpeg Feature How a gender-based violence survivor gained access to justice and now supports other women in Bolivia 25 February 2026" [ref=e487] [cursor=pointer]:
+                  - /url: https://lac.unwomen.org/en/stories/noticia/2026/02/rosmery-ramirez-como-una-sobreviviente-de-violencia-logro-acceso-a-la-justicia
+                  - generic [ref=e488]:
+                    - img "dscn3492.jpg.jpeg" [ref=e493]
+                    - generic [ref=e495]: Feature
+                    - heading "How a gender-based violence survivor gained access to justice and now supports other women in Bolivia" [level=3] [ref=e496]
+                    - time [ref=e497]: 25 February 2026
+                - article [ref=e501]:
+                  - link "Explainer Five ways activists are fighting for menstrual justice in Türkiye 28 May 2025" [ref=e502] [cursor=pointer]:
+                    - /url: /en/articles/explainer/five-ways-activists-are-fighting-for-menstrual-justice-in-turkey
+                    - generic [ref=e503]:
+                      - article [ref=e506]:
+                        - generic [ref=e507]:
+                          - generic [ref=e508]: Image
+                          - img "menstrual justice activists in turkey take materials to women and girls in a disaster zone" [ref=e511]
+                      - generic [ref=e513]: Explainer
+                      - heading "Five ways activists are fighting for menstrual justice in Türkiye" [level=3] [ref=e514]
+                      - time [ref=e515]: 28 May 2025
+      - text: 
+    - contentinfo [ref=e516]:
+      - generic [ref=e517]:
+        - generic [ref=e518]:
+          - navigation "Footer menu-HQ" [ref=e521]:
+            - heading "Footer menu-HQ" [level=2] [ref=e522]
+            - list [ref=e523]:
+              - listitem [ref=e524]:
+                - link "News and stories" [ref=e525] [cursor=pointer]:
+                  - /url: /en/news-stories
+              - listitem [ref=e526]:
+                - link "Resources" [ref=e527] [cursor=pointer]:
+                  - /url: /en/resources
+              - listitem [ref=e528]:
+                - link "What we do" [ref=e529] [cursor=pointer]:
+                  - /url: /en/what-we-do
+              - listitem [ref=e530]:
+                - link "How we work" [ref=e531] [cursor=pointer]:
+                  - /url: /en/how-we-work
+              - listitem [ref=e532]:
+                - link "Where we are" [ref=e533] [cursor=pointer]:
+                  - /url: /en/where-we-are
+            - list [ref=e534]:
+              - listitem [ref=e535]:
+                - link "Partnerships" [ref=e536] [cursor=pointer]:
+                  - /url: /en/partnerships
+              - listitem [ref=e537]:
+                - link "Employment" [ref=e538] [cursor=pointer]:
+                  - /url: /en/about-us/employment
+              - listitem [ref=e539]:
+                - link "Procurement" [ref=e540] [cursor=pointer]:
+                  - /url: /en/about-us/procurement
+              - listitem [ref=e541]:
+                - link "Contact us" [ref=e542] [cursor=pointer]:
+                  - /url: /en/about-us/contact-us
+            - list [ref=e543]:
+              - listitem [ref=e544]:
+                - link "Executive Board" [ref=e545] [cursor=pointer]:
+                  - /url: /en/executive-board
+              - listitem [ref=e546]:
+                - link "Commission on the Status of Women" [ref=e547] [cursor=pointer]:
+                  - /url: /en/how-we-work/commission-on-the-status-of-women
+          - generic [ref=e549]:
+            - navigation "Donate button menu [Footer tablet]":
+              - heading "Donate button menu [Footer tablet]" [level=2] [ref=e550]
+            - generic [ref=e553]:
+              - generic [ref=e554]: Search
+              - textbox "Search" [ref=e555]:
+                - /placeholder: Search...
+        - generic [ref=e559]:
+          - navigation "Donate button menu [Footer]" [ref=e560]:
+            - heading "Donate button menu [Footer]" [level=2] [ref=e561]
+            - list [ref=e562]:
+              - listitem [ref=e563]:
+                - link "Donate" [ref=e564] [cursor=pointer]:
+                  - /url: https://donate.unwomen.org/en/donate-to-international-womens-day?utm_source=unwomen.org&utm_medium=cta-footer&utm_campaign=IWD-2026&utm_content=donate-button&utm_term=fix-footer
+          - navigation "Social media menu" [ref=e565]:
+            - heading "Social media menu" [level=2] [ref=e566]
+            - list [ref=e567]:
+              - listitem [ref=e568]:
+                - link "Facebook" [ref=e569] [cursor=pointer]:
+                  - /url: https://www.facebook.com/unwomen
+                  - generic [ref=e570]:
+                    - text: 
+                    - generic [ref=e571]: Facebook
+              - listitem [ref=e572]:
+                - link "Twitter" [ref=e573] [cursor=pointer]:
+                  - /url: https://x.com/UN_Women
+                  - generic [ref=e575]: Twitter
+              - listitem [ref=e576]:
+                - link "LinkedIn" [ref=e577] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/un-women
+                  - generic [ref=e578]:
+                    - text: 
+                    - generic [ref=e579]: LinkedIn
+              - listitem [ref=e580]:
+                - link "Flickr" [ref=e581] [cursor=pointer]:
+                  - /url: https://www.flickr.com/photos/unwomen
+                  - generic [ref=e582]:
+                    - text: 
+                    - generic [ref=e583]: Flickr
+              - listitem [ref=e584]:
+                - link "Snapchat" [ref=e585] [cursor=pointer]:
+                  - /url: https://www.snapchat.com/add/unwomen
+                  - generic [ref=e586]:
+                    - text: 
+                    - generic [ref=e587]: Snapchat
+              - listitem [ref=e588]:
+                - link "YouTube" [ref=e589] [cursor=pointer]:
+                  - /url: https://www.youtube.com/UNWomen?reload=9
+                  - generic [ref=e590]:
+                    - text: 
+                    - generic [ref=e591]: YouTube
+              - listitem [ref=e592]:
+                - link "Instagram" [ref=e593] [cursor=pointer]:
+                  - /url: https://www.instagram.com/unwomen
+                  - generic [ref=e594]:
+                    - text: 
+                    - generic [ref=e595]: Instagram
+          - article [ref=e598]:
+            - img "UN Women - For all women and girls" [ref=e602]
+        - navigation "Footer bottom [Menu]" [ref=e604]:
+          - heading "Footer bottom [Menu]" [level=2] [ref=e605]
+          - list [ref=e606]:
+            - listitem [ref=e607]:
+              - link "Copyright" [ref=e608] [cursor=pointer]:
+                - /url: /en/copyright
+            - listitem [ref=e609]:
+              - link "Information security" [ref=e610] [cursor=pointer]:
+                - /url: /en/information-security
+            - listitem [ref=e611]:
+              - link "Privacy Policy" [ref=e612] [cursor=pointer]:
+                - /url: /en/privacy-notice
+            - listitem [ref=e613]:
+              - link "Report wrongdoing" [ref=e614] [cursor=pointer]:
+                - /url: /en/about-us/accountability/investigations
+            - listitem [ref=e615]:
+              - link "Terms of Use" [ref=e616] [cursor=pointer]:
+                - /url: /en/terms-of-use
+    - text:   
+```
